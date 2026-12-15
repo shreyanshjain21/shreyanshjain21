@@ -6,6 +6,7 @@ I write about how teams use AI at work, how office space should follow how peopl
 
 **Writing**
 
+- [Write down what was decided before everyone leaves the room](https://medium.com/@shreyanshjain21/write-down-what-was-decided-before-everyone-leaves-the-room-4b907dd94bec)
 - [The current version is on someone's laptop](https://medium.com/@shreyanshjain21/the-current-version-is-on-someones-laptop-2d9eb2c9be1f)
 - [Write down who can say yes](https://medium.com/@shreyanshjain21/write-down-who-can-say-yes-06f60e1d9628)
 - [AI makes people faster. Teams still wait at the handoff.](https://medium.com/@shreyanshjain21/ai-makes-people-faster-teams-still-wait-at-the-handoff-273ad70785a8)
