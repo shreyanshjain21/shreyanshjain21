@@ -6,6 +6,7 @@ I write about how teams use AI at work, how office space should follow how peopl
 
 **Writing**
 
+- [Decide what should not be pasted into an AI tool](https://medium.com/@shreyanshjain21/decide-what-should-not-be-pasted-into-an-ai-tool-ee84b9b951f4)
 - [Write down what was decided before everyone leaves the room](https://medium.com/@shreyanshjain21/write-down-what-was-decided-before-everyone-leaves-the-room-4b907dd94bec)
 - [The current version is on someone's laptop](https://medium.com/@shreyanshjain21/the-current-version-is-on-someones-laptop-2d9eb2c9be1f)
 - [Write down who can say yes](https://medium.com/@shreyanshjain21/write-down-who-can-say-yes-06f60e1d9628)
